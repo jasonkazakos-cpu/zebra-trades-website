@@ -35,7 +35,7 @@ const packages: Package[] = [
     duration: "Single Job",
     bestFor: "Best for one quick job that needs sorting",
     description:
-      "Ideal for one task on its own — a door handle replacement, a TV mount, or a quick repair.",
+      "Ideal for one task on its own — a door handle replacement or a quick repair.",
     features: [
       "Ideal for a single, straightforward task",
       "No job too small",
