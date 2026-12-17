@@ -50,7 +50,7 @@ export const guides: Guide[] = [
       },
       {
         heading: "Fixed-Price Jobs vs Day Rates",
-        body: "Many handymen — including Zebra Trades — offer fixed prices for common jobs like door fitting (from £120), TV wall mounting (from £120) and flat-pack assembly (from £75). If you have a list of jobs, booking a half-day (£185) or full-day (£320) visit often works out better value than paying per task.",
+        body: "Many handymen — including Zebra Trades — offer fixed prices for common jobs like door fitting (from £120), TV wall mounting (from £120) and flat-pack assembly (from £75). If you have a list of jobs, booking a half-day (£185) or full-day visit (currently on special offer at £270, usually £320) often works out better value than paying per task.",
       },
       {
         heading: "What's Included?",

@@ -4,6 +4,10 @@ import Link from "next/link";
 export type Package = {
   name: string;
   price: string;
+  /** Original price shown crossed out when the package is on offer */
+  wasPrice?: string;
+  /** Badge text shown when wasPrice is set (defaults to "Special Offer") */
+  offerLabel?: string;
   bestFor?: string;
   duration?: string;
   size?: string;
@@ -15,7 +19,12 @@ export type Package = {
 
 export default function PackageCard({ pkg }: { pkg: Package }) {
   return (
-    <div className="flex flex-col rounded-sm border border-line bg-paper p-7">
+    <div className={`relative flex flex-col rounded-sm border bg-paper p-7 ${pkg.wasPrice ? "border-accent ring-1 ring-accent" : "border-line"}`}>
+      {pkg.wasPrice && (
+        <span className="absolute -top-3 right-5 rounded-full bg-accent px-3 py-1 font-mono text-[11px] font-semibold uppercase tracking-wide text-paper">
+          {pkg.offerLabel ?? "Special Offer"}
+        </span>
+      )}
       {pkg.duration && (
         <span className="inline-flex items-center gap-1.5 self-start rounded-full bg-accent-soft px-3 py-1 font-mono text-[11px] uppercase tracking-wide text-accent-dark">
           <Clock className="size-3.5" strokeWidth={2} aria-hidden="true" />
@@ -26,8 +35,16 @@ export default function PackageCard({ pkg }: { pkg: Package }) {
       <h3 className={`font-display text-2xl font-bold uppercase tracking-tight text-ink ${pkg.duration ? "mt-5" : ""}`}>
         {pkg.name}
       </h3>
-      <p className="mt-1 font-display text-3xl font-bold text-accent">
-        {pkg.price}
+      <p className="mt-1 flex items-baseline gap-3 font-display text-3xl font-bold text-accent">
+        {pkg.wasPrice && (
+          <s className="text-xl font-semibold text-slate decoration-2" aria-label={`Was ${pkg.wasPrice}`}>
+            {pkg.wasPrice}
+          </s>
+        )}
+        <span>
+          {pkg.wasPrice && <span className="sr-only">Now </span>}
+          {pkg.price}
+        </span>
       </p>
       {pkg.size && (
         <p className="mt-3 flex items-center gap-1.5 font-mono text-xs uppercase tracking-wide text-slate">

@@ -57,7 +57,9 @@ const packages: Package[] = [
   },
   {
     name: "Full Day Home Maintenance Visit",
-    price: "£320",
+    price: "£270",
+    wasPrice: "£320",
+    offerLabel: "Special Offer",
     duration: "A Full Working Day",
     bestFor: "Best for bigger projects or a long task list",
     description:
@@ -97,7 +99,7 @@ const categories: PricingCategory[] = [
       { name: "Odd Jobs (first hour)", price: "£75" },
       { name: "Odd Jobs (second hour onwards)", price: "£45" },
       { name: "Half Day (4 hours)", price: "£185" },
-      { name: "Full Day (8 hours incl. tidy up time)", price: "£320" },
+      { name: "Full Day (8 hours incl. tidy up time)", price: "£270", wasPrice: "£320" },
     ],
   },
   {

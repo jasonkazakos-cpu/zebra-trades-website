@@ -3,6 +3,8 @@ import { ServiceIcon } from "@/components/icon-map";
 export type PricingItem = {
   name: string;
   price: string;
+  /** Original price shown crossed out when the item is on offer */
+  wasPrice?: string;
 };
 
 export type PricingCategory = {
@@ -36,7 +38,18 @@ export default function PricingCategoryCard({
           >
             <span className="text-ink-soft">{item.name}</span>
             <span className="whitespace-nowrap font-mono font-semibold text-ink">
-              {item.price}
+              {item.wasPrice && (
+                <>
+                  <span className="mr-1.5 rounded-full bg-accent px-2 py-0.5 font-sans text-[10px] font-semibold uppercase tracking-wide text-paper">
+                    Offer
+                  </span>
+                  <s className="mr-1.5 font-normal text-slate" aria-label={`Was ${item.wasPrice}`}>
+                    {item.wasPrice}
+                  </s>
+                  <span className="sr-only">Now </span>
+                </>
+              )}
+              <span className={item.wasPrice ? "text-accent" : undefined}>{item.price}</span>
             </span>
           </div>
         ))}
