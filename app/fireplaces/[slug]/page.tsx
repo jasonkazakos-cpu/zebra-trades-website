@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!fp) return {};
   if (fp.seo) {
     return {
-      title: fp.seo.title,
+      title: { absolute: fp.seo.title },
       description: fp.seo.description,
       alternates: { canonical: fp.seo.canonicalPath },
       openGraph: { images: [fp.seo.image] },
@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const description = fp.shortDescription ?? fp.description.split("\n\n")[0];
   const image = fp.images.main ?? fp.images.sales ?? fp.images.gallery[0] ?? undefined;
   return {
-    title: `${title} | Zebra Trades`,
+    title,
     description,
     openGraph: image ? { images: [image] } : undefined,
   };

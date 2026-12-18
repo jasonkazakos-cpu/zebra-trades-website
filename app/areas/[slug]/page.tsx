@@ -24,7 +24,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const loc = locations.find((l) => l.slug === slug);
   if (!loc) return {};
   return {
-    title: loc.seoTitle,
+    // The layout template appends "| Zebra Trades", so strip it here.
+    title: loc.seoTitle.replace(/ \| Zebra Trades$/, ""),
     description: loc.seoDescription,
     alternates: { canonical: `/areas/${loc.slug}` },
     robots: loc.core ? undefined : { index: false, follow: true },

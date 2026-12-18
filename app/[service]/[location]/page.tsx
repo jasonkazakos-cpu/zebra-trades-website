@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const svc = resolveService(serviceParam);
   const loc = locations.find((l) => l.slug === locationParam);
   if (!svc || !loc) return {};
-  const title = `${svc.title} in ${loc.name} | Zebra Trades`;
+  const title = `${svc.title} in ${loc.name}`;
   const description = `Professional ${svc.title.toLowerCase()} services in ${loc.name}, ${loc.county}. ${svc.tagline ?? svc.teaser} Free no-obligation quotes from Zebra Trades.`;
   return {
     title,

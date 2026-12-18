@@ -8,7 +8,7 @@ import GuidesGrid from "@/components/guides/GuidesGrid";
 import { guides, categories } from "@/data/guides";
 
 export const metadata: Metadata = {
-  title: "Advice & Guides | Zebra Trades",
+  title: "Advice & Guides",
   description:
     "Practical advice on home maintenance, kitchen fitting, plumbing, appliance installation and more — from the team at Zebra Trades in Cheshunt, Hertfordshire.",
   keywords: [

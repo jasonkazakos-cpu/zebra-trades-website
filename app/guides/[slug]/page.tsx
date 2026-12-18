@@ -17,7 +17,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const guide = guides.find((g) => g.slug === slug);
   if (!guide) return {};
   return {
-    title: guide.seoTitle ?? `${guide.title} | Zebra Trades`,
+    // Custom SEO titles already end with the brand, so use them as-is.
+    title: guide.seoTitle ? { absolute: guide.seoTitle } : guide.title,
     description: guide.seoDescription ?? guide.excerpt,
   };
 }
