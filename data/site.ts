@@ -4,6 +4,9 @@ export const siteConfig = {
   motto: "Black & White Prices. Lots of Colours.",
   phoneDisplay: "07872 121425",
   phoneHref: "tel:+447872121425",
+  whatsappHref:
+    "https://wa.me/447872121425?text=" +
+    encodeURIComponent("Hi Zebra Trades, I found you on your website and I'd like a quote for: "),
   email: "info@zebratrades.co.uk",
   facebookUrl: "https://www.facebook.com/ZebraTradesUK/",
   facebookReviewsUrl: "https://www.facebook.com/ZebraTradesUK/reviews",
