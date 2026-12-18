@@ -1,11 +1,9 @@
 "use client";
 
-import Script from "next/script";
 import Link from "next/link";
 import { useEffect, useSyncExternalStore } from "react";
-import { tracking, trackConversion } from "@/data/tracking";
+import { trackingEnabled, trackConversion, CONSENT_KEY } from "@/data/tracking";
 
-const CONSENT_KEY = "zt-cookie-consent";
 type Choice = "granted" | "denied";
 
 // Fallback for browsers that block storage: the choice lasts this visit.
@@ -47,17 +45,17 @@ function applyConsent(choice: Choice) {
   });
 }
 
-// Loads the Google Ads tag (Consent Mode v2, everything denied until the
-// visitor accepts), shows the cookie banner, and counts phone and WhatsApp
-// taps as conversions. Renders nothing while googleAdsId is empty.
+// Shows the cookie banner and counts phone and WhatsApp taps as conversions.
+// The Google tags themselves load from <head> (see headTrackingScript in
+// data/tracking.ts). Renders nothing while no tracking ID is set.
 export default function GoogleAds() {
-  const id = tracking.googleAdsId;
+  const enabled = trackingEnabled;
   // "pending" on the server so the banner never flashes before we know.
   const choice = useSyncExternalStore(subscribe, readChoice, () => "pending" as const);
   const showBanner = choice === null;
 
   useEffect(() => {
-    if (!id) return;
+    if (!enabled) return;
 
     function onClick(e: MouseEvent) {
       const link = (e.target as Element | null)?.closest?.("a");
@@ -67,9 +65,9 @@ export default function GoogleAds() {
     }
     document.addEventListener("click", onClick, true);
     return () => document.removeEventListener("click", onClick, true);
-  }, [id]);
+  }, [enabled]);
 
-  if (!id) return null;
+  if (!enabled) return null;
 
   function choose(choice: Choice) {
     applyConsent(choice);
@@ -78,17 +76,6 @@ export default function GoogleAds() {
 
   return (
     <>
-      <Script id="gtag-consent-default" strategy="afterInteractive">
-        {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;
-gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
-try{if(localStorage.getItem('${CONSENT_KEY}')==='granted'){gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});}}catch(e){}
-gtag('js',new Date());gtag('config','${id}');`}
-      </Script>
-      <Script
-        src={`https://www.googletagmanager.com/gtag/js?id=${id}`}
-        strategy="afterInteractive"
-      />
-
       {showBanner && (
         <div
           role="dialog"

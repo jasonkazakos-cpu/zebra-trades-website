@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import GoogleAds from "@/components/GoogleAds";
+import { headTrackingScript, CONSENT_KEY } from "@/data/tracking";
 import "./globals.css";
 
 const displayFont = localFont({
@@ -80,6 +81,14 @@ export default function RootLayout({
       lang="en-GB"
       className={`${displayFont.variable} ${bodyFont.variable} ${monoFont.variable} h-full antialiased`}
     >
+      <head>
+        {headTrackingScript(CONSENT_KEY) && (
+          <script
+            id="google-tag-manager"
+            dangerouslySetInnerHTML={{ __html: headTrackingScript(CONSENT_KEY) }}
+          />
+        )}
+      </head>
       <body className="min-h-full flex flex-col bg-paper text-ink font-body">
         <a
           href="#main-content"
