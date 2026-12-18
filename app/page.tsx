@@ -8,7 +8,7 @@ import ValueProps from "@/components/ValueProps";
 import ProcessSteps from "@/components/ProcessSteps";
 import SectionHeading from "@/components/SectionHeading";
 import CoverageArea from "@/components/CoverageArea";
-import Testimonials from "@/components/Testimonials";
+import Testimonials, { GoogleRatingBadge } from "@/components/Testimonials";
 import CtaBand from "@/components/CtaBand";
 import { services } from "@/data/services";
 import { siteConfig } from "@/data/site";
@@ -68,6 +68,10 @@ export default function Home() {
                 <Award className="size-3.5 text-accent" aria-hidden="true" />
                 Established {siteConfig.yearsAsZebra} Years
               </span>
+            </div>
+
+            <div className="mt-6">
+              <GoogleRatingBadge dark />
             </div>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
