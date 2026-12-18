@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import GoogleAds from "@/components/GoogleAds";
 import "./globals.css";
 
 const displayFont = localFont({
@@ -92,6 +93,7 @@ export default function RootLayout({
         </main>
         <Footer />
         <WhatsAppButton />
+        <GoogleAds />
       </body>
     </html>
   );

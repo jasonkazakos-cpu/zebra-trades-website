@@ -1,10 +1,11 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { CheckCircle2 } from "lucide-react";
 import { useForm, ValidationError } from "@formspree/react";
+import { trackConversion } from "@/data/tracking";
 import { services } from "@/data/services";
 
 const FORMSPREE_FORM_ID = "xdavanak";
@@ -52,6 +53,10 @@ export default function ContactForm() {
     setValidationError("");
     formspreeSubmit(e);
   }
+
+  useEffect(() => {
+    if (formspreeState.succeeded) trackConversion("form");
+  }, [formspreeState.succeeded]);
 
   if (formspreeState.succeeded) {
     return (
