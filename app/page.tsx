@@ -10,6 +10,8 @@ import SectionHeading from "@/components/SectionHeading";
 import CoverageArea from "@/components/CoverageArea";
 import Testimonials, { GoogleRatingBadge } from "@/components/Testimonials";
 import CtaBand from "@/components/CtaBand";
+import Gallery from "@/components/Gallery";
+import { recentWork } from "@/data/recent-work";
 import { services } from "@/data/services";
 import { siteConfig } from "@/data/site";
 import { ArrowRight, Wrench, Award } from "lucide-react";
@@ -226,6 +228,32 @@ export default function Home() {
                 </div>
               </div>
             </div>
+          </div>
+        </Container>
+      </section>
+
+      <section id="recent-work" className="bg-chalk">
+        <Container className="py-16 sm:py-20">
+          <SectionHeading
+            eyebrow="Recent Work"
+            title="Jobs We're Proud Of"
+            subtitle="A few recent projects from across Hertfordshire. Tap any photo to see it full size."
+          />
+          <div className="mt-10">
+            <Gallery images={recentWork} />
+          </div>
+          <div className="mt-8 flex flex-wrap items-center gap-4">
+            <Button href="/kitchen-installation" variant="primary" icon={<ArrowRight className="size-4" aria-hidden="true" />}>
+              See Kitchen Installation
+            </Button>
+            <a
+              href={siteConfig.googleReadReviewsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-sm font-semibold text-ink underline underline-offset-4"
+            >
+              See hundreds more photos on our Google profile
+            </a>
           </div>
         </Container>
       </section>
