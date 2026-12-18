@@ -43,6 +43,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title,
     description,
     alternates: { canonical: `/${serviceParam}/${locationParam}` },
+    // Templated pages: kept for visitors, hidden from Google to avoid thin/duplicate content.
+    robots: { index: false, follow: true },
     openGraph: {
       title,
       description,

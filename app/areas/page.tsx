@@ -43,7 +43,7 @@ export default function AreasPage() {
             subtitle={`We cover ${locations.length} towns and villages across Hertfordshire, Essex and Middlesex — with more added regularly.`}
           />
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-            {locations.map((loc) => (
+            {[...locations].sort((a, b) => Number(!!b.core) - Number(!!a.core)).map((loc) => (
               <Link
                 key={loc.slug}
                 href={`/areas/${loc.slug}`}

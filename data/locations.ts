@@ -13,6 +13,8 @@ export type Location = {
   seoTitle: string;
   seoDescription: string;
   faqs: { question: string; answer: string }[];
+  // Core towns: indexed by Google and listed first. Others stay live but are hidden from search.
+  core?: boolean;
 };
 
 export const serviceLinks: { label: string; href: string; description: string }[] = [
@@ -29,7 +31,29 @@ export const serviceLinks: { label: string; href: string; description: string }[
 
 export const locations: Location[] = [
   {
+    slug: "brookmans-park",
+    core: true,
+    name: "Brookmans Park",
+    county: "Hertfordshire",
+    canonicalUrl: "/areas/brookmans-park",
+    latitude: 51.7213,
+    longitude: -0.2016,
+    postcodeDistricts: ["AL9"],
+    heroText: "Home Improvement Services in Brookmans Park",
+    intro: "Brookmans Park is a short drive west of our Cheshunt base and well within our regular working area. Many properties here are larger detached and semi-detached homes, which suits the bigger projects we love: open-plan kitchens, extensions finished with a new kitchen and island, media walls and fitted furniture. We also take on smaller handyman jobs, with the same fixed, written pricing on every visit.",
+    nearbyTowns: ["Potters Bar", "Hatfield", "Cuffley", "Welwyn Garden City"],
+    seoTitle: "Kitchen Fitting & Home Improvements in Brookmans Park | Zebra Trades",
+    seoDescription: "Kitchen installation, handyman, media walls and fitted furniture in Brookmans Park (AL9). Local Hertfordshire tradesman with 28 years' experience. Free fixed-price quotes.",
+    faqs: [
+      { question: "Do you cover Brookmans Park?", answer: "Yes. Brookmans Park is within our regular working area, and we take on everything from full kitchen installations to smaller handyman jobs." },
+      { question: "Can you design and fit a kitchen in Brookmans Park?", answer: "Yes. We design, supply and install kitchens, including open-plan layouts with islands. You can see one of our Brookmans Park kitchens in the photos on this page." },
+      { question: "Do you charge extra to travel to Brookmans Park?", answer: "No. Brookmans Park is within our standard area, so the prices on our website apply." },
+      { question: "How do I get a quote in Brookmans Park?", answer: "Call, WhatsApp or use the contact form. For bigger jobs we'll arrange a free visit and then send a written, fixed-price quote." },
+    ],
+  },
+  {
     slug: "cheshunt",
+    core: true,
     name: "Cheshunt",
     county: "Hertfordshire",
     canonicalUrl: "/areas/cheshunt",
@@ -50,6 +74,7 @@ export const locations: Location[] = [
   },
   {
     slug: "broxbourne",
+    core: true,
     name: "Broxbourne",
     county: "Hertfordshire",
     canonicalUrl: "/areas/broxbourne",
@@ -70,6 +95,7 @@ export const locations: Location[] = [
   },
   {
     slug: "waltham-cross",
+    core: true,
     name: "Waltham Cross",
     county: "Hertfordshire",
     canonicalUrl: "/areas/waltham-cross",
@@ -90,6 +116,7 @@ export const locations: Location[] = [
   },
   {
     slug: "hoddesdon",
+    core: true,
     name: "Hoddesdon",
     county: "Hertfordshire",
     canonicalUrl: "/areas/hoddesdon",
@@ -110,6 +137,7 @@ export const locations: Location[] = [
   },
   {
     slug: "hertford",
+    core: true,
     name: "Hertford",
     county: "Hertfordshire",
     canonicalUrl: "/areas/hertford",
@@ -170,6 +198,7 @@ export const locations: Location[] = [
   },
   {
     slug: "cuffley",
+    core: true,
     name: "Cuffley",
     county: "Hertfordshire",
     canonicalUrl: "/areas/cuffley",
@@ -190,6 +219,7 @@ export const locations: Location[] = [
   },
   {
     slug: "goffs-oak",
+    core: true,
     name: "Goffs Oak",
     county: "Hertfordshire",
     canonicalUrl: "/areas/goffs-oak",
@@ -210,6 +240,7 @@ export const locations: Location[] = [
   },
   {
     slug: "enfield",
+    core: true,
     name: "Enfield",
     county: "Middlesex",
     canonicalUrl: "/areas/enfield",
@@ -290,6 +321,7 @@ export const locations: Location[] = [
   },
   {
     slug: "waltham-abbey",
+    core: true,
     name: "Waltham Abbey",
     county: "Essex",
     canonicalUrl: "/areas/waltham-abbey",
@@ -409,3 +441,5 @@ export const locations: Location[] = [
     ],
   },
 ];
+
+export const coreLocations = locations.filter((l) => l.core);

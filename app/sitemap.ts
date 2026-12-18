@@ -1,8 +1,7 @@
 import type { MetadataRoute } from "next";
 
 export const dynamic = "force-static";
-import { locations, serviceLinks } from "@/data/locations";
-import { services } from "@/data/services";
+import { locations } from "@/data/locations";
 import { guides } from "@/data/guides";
 import { fireplaces } from "@/data/fireplaces";
 
@@ -40,7 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   // Area pages
-  const areaPages: MetadataRoute.Sitemap = locations.map((loc) => ({
+  const areaPages: MetadataRoute.Sitemap = locations.filter((l) => l.core).map((loc) => ({
     url: `${BASE_URL}/areas/${loc.slug}`,
     lastModified: now,
     changeFrequency: "monthly" as const,
@@ -55,22 +54,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  // Service + location combination pages
-  const serviceLocationPages: MetadataRoute.Sitemap = services.flatMap((svc) => {
-    const serviceSlug = svc.locationSlug ?? svc.slug;
-    return locations.map((loc) => ({
-      url: `${BASE_URL}/${serviceSlug}/${loc.slug}`,
-      lastModified: now,
-      changeFrequency: "monthly" as const,
-      priority: 0.6,
-    }));
-  });
-
   return [
     ...staticPages,
     ...fireplacePages,
     ...areaPages,
     ...guidePages,
-    ...serviceLocationPages,
   ];
 }

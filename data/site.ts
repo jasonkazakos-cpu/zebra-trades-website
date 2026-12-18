@@ -33,6 +33,9 @@ export const siteConfig = {
     "Cuffley",
     "Goffs Oak",
     "Enfield",
+    "Hertford",
+    "Brookmans Park",
+    "Waltham Abbey",
   ],
 };
 

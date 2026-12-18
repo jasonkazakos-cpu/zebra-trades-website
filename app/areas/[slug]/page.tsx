@@ -7,6 +7,8 @@ import ValueProps from "@/components/ValueProps";
 import Faq from "@/components/Faq";
 import CtaBand from "@/components/CtaBand";
 import Testimonials from "@/components/Testimonials";
+import Gallery from "@/components/Gallery";
+import { recentWork } from "@/data/recent-work";
 import { locations, serviceLinks } from "@/data/locations";
 import { siteConfig } from "@/data/site";
 import { MapPin, ArrowRight } from "lucide-react";
@@ -25,6 +27,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: loc.seoTitle,
     description: loc.seoDescription,
     alternates: { canonical: `/areas/${loc.slug}` },
+    robots: loc.core ? undefined : { index: false, follow: true },
     openGraph: {
       title: loc.seoTitle,
       description: loc.seoDescription,
@@ -51,6 +54,9 @@ export default async function AreaPage({ params }: Props) {
   const { slug } = await params;
   const loc = locations.find((l) => l.slug === slug);
   if (!loc) notFound();
+
+  const localWork = recentWork.filter((w) => w.town === loc.slug);
+  const showcase = (localWork.length ? [...localWork, ...recentWork.filter((w) => w.town !== loc.slug)] : recentWork).slice(0, 3);
 
   const quoteHref = `/contact?area=${encodeURIComponent(loc.name)}`;
 
@@ -246,6 +252,22 @@ export default async function AreaPage({ params }: Props) {
           />
           <div className="mt-10">
             <ValueProps />
+          </div>
+        </Container>
+      </section>
+
+      {/* Recent work */}
+      <section className="bg-paper">
+        <Container className="py-16 sm:py-20">
+          <SectionHeading
+            eyebrow="Recent Work"
+            title={localWork.length ? `Our Work in ${loc.name}` : `Recent Work Near ${loc.name}`}
+            subtitle={localWork.length
+              ? `A recent ${loc.name} project, plus more of our work from around the area.`
+              : "A few recent projects from around Hertfordshire."}
+          />
+          <div className="mt-10">
+            <Gallery images={showcase} />
           </div>
         </Container>
       </section>
