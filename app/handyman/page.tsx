@@ -256,7 +256,7 @@ export default function HandymanPage() {
           <SectionHeading
             eyebrow="What Customers Say"
             title="Trusted By Homeowners Locally"
-            subtitle="Example reviews — a flavour of the feedback we aim for on every job."
+            subtitle="Real reviews from our customers on Google, quoted word for word."
           />
           <div className="mt-10">
             <Testimonials />

@@ -329,7 +329,7 @@ export default function ApplianceInstallationPage() {
           <SectionHeading
             eyebrow="What Customers Say"
             title="Trusted By Homeowners Locally"
-            subtitle="Example reviews — placeholder text to be replaced with real customer feedback."
+            subtitle="Real reviews from our customers on Google, quoted word for word."
           />
           <div className="mt-10">
             <Testimonials />
