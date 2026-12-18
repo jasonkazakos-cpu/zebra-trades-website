@@ -12,6 +12,9 @@ export const siteConfig = {
   facebookReviewsUrl: "https://www.facebook.com/ZebraTradesUK/reviews",
   googleReviewUrl: "https://g.page/r/CVm_NAMmnyldEAE/review",
   googleReadReviewsUrl: "https://maps.google.com/?cid=6713071705183797081",
+  // Update these when the Google profile changes
+  googleRating: 5.0,
+  googleReviewCount: 38,
   // TODO: confirm real opening hours
   hours: [
     { days: "Monday – Friday", time: "8:00am – 6:00pm" },

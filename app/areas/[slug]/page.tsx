@@ -6,9 +6,10 @@ import SectionHeading from "@/components/SectionHeading";
 import ValueProps from "@/components/ValueProps";
 import Faq from "@/components/Faq";
 import CtaBand from "@/components/CtaBand";
+import Testimonials from "@/components/Testimonials";
 import { locations, serviceLinks } from "@/data/locations";
 import { siteConfig } from "@/data/site";
-import { Star, MapPin, ArrowRight } from "lucide-react";
+import { MapPin, ArrowRight } from "lucide-react";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -249,36 +250,16 @@ export default async function AreaPage({ params }: Props) {
         </Container>
       </section>
 
-      {/* Testimonials placeholder */}
+      {/* Testimonials */}
       <section className="bg-chalk">
         <Container className="py-16 sm:py-20">
           <SectionHeading
             eyebrow="Customer Reviews"
             title={`Trusted by Homeowners in ${loc.name}`}
-            subtitle="Real reviews from customers across the area — more coming soon."
+            subtitle="Real reviews from our customers on Google."
           />
-          <div className="mt-10 grid gap-6 sm:grid-cols-3">
-            {[
-              { quote: "Straightforward, professional and the price didn't change once the job started. Would book again without hesitation.", name: "Local customer", service: "Kitchen Installation" },
-              { quote: "Came round the same week, fixed the problem properly first time and left the place spotless. Exactly what you want from a tradesperson.", name: "Local customer", service: "Plumbing" },
-              { quote: "The media wall looks incredible. Couldn't be happier with the finish and the whole process from quote to completion was completely stress-free.", name: "Local customer", service: "Media Walls" },
-            ].map((t, i) => (
-              <figure key={i} className="flex flex-col rounded-sm border border-line bg-paper p-6">
-                <div className="flex gap-0.5 text-accent" aria-hidden="true">
-                  {Array.from({ length: 5 }).map((_, s) => (
-                    <Star key={s} className="size-4 fill-current" strokeWidth={0} />
-                  ))}
-                </div>
-                <blockquote className="mt-4 flex-1 text-sm leading-relaxed text-slate">
-                  &ldquo;{t.quote}&rdquo;
-                </blockquote>
-                <figcaption className="mt-5 border-t border-line pt-4 text-sm">
-                  <span className="font-display font-bold uppercase tracking-tight text-ink">{t.name}</span>
-                  <span className="text-slate"> &middot; {loc.name}</span>
-                  <p className="mt-0.5 font-mono text-xs uppercase tracking-wide text-slate">{t.service}</p>
-                </figcaption>
-              </figure>
-            ))}
+          <div className="mt-10">
+            <Testimonials />
           </div>
         </Container>
       </section>

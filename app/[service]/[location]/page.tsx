@@ -6,10 +6,11 @@ import SectionHeading from "@/components/SectionHeading";
 import ValueProps from "@/components/ValueProps";
 import Faq from "@/components/Faq";
 import CtaBand from "@/components/CtaBand";
+import Testimonials from "@/components/Testimonials";
 import { locations } from "@/data/locations";
 import { services } from "@/data/services";
 import { siteConfig } from "@/data/site";
-import { MapPin, CheckCircle, ArrowRight, Star } from "lucide-react";
+import { MapPin, CheckCircle, ArrowRight } from "lucide-react";
 
 type Props = { params: Promise<{ service: string; location: string }> };
 
@@ -290,30 +291,10 @@ export default async function ServiceLocationPage({ params }: Props) {
           <SectionHeading
             eyebrow="Customer Reviews"
             title={`Trusted by Homeowners in ${loc.name}`}
-            subtitle="Genuine reviews from customers across the area."
+            subtitle="Real reviews from our customers on Google."
           />
-          <div className="mt-10 grid gap-6 sm:grid-cols-3">
-            {[
-              { quote: `Really pleased with the ${svc.title.toLowerCase()} work. Professional from start to finish and the price matched the quote exactly.`, name: "Local customer", service: svc.title },
-              { quote: "Turned up on time, kept the place tidy and did the job properly. Exactly what you want.", name: "Local customer", service: svc.title },
-              { quote: "Good honest pricing, no pressure and a great result. Will definitely use again.", name: "Local customer", service: svc.title },
-            ].map((t, i) => (
-              <figure key={i} className="flex flex-col rounded-sm border border-line bg-chalk p-6">
-                <div className="flex gap-0.5 text-accent" aria-hidden="true">
-                  {Array.from({ length: 5 }).map((_, s) => (
-                    <Star key={s} className="size-4 fill-current" strokeWidth={0} />
-                  ))}
-                </div>
-                <blockquote className="mt-4 flex-1 text-sm leading-relaxed text-slate">
-                  &ldquo;{t.quote}&rdquo;
-                </blockquote>
-                <figcaption className="mt-5 border-t border-line pt-4 text-sm">
-                  <span className="font-display font-bold uppercase tracking-tight text-ink">{t.name}</span>
-                  <span className="text-slate"> &middot; {loc.name}</span>
-                  <p className="mt-0.5 font-mono text-xs uppercase tracking-wide text-slate">{t.service}</p>
-                </figcaption>
-              </figure>
-            ))}
+          <div className="mt-10">
+            <Testimonials />
           </div>
         </Container>
       </section>
