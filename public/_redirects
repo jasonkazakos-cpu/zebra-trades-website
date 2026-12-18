@@ -1,0 +1,11 @@
+# Retired services (Dec 2026) — permanent redirects so old links and search results still land somewhere useful.
+/plumbing /handyman 301
+/plumbing/* /handyman 301
+/air-conditioning /services 301
+/air-conditioning/* /services 301
+/man-and-van /services 301
+/man-and-van/* /services 301
+/screens-and-privacy-panels /pergolas 301
+/screens-and-privacy-panels/* /pergolas 301
+/kitchen-design /kitchens-and-interiors 301
+/kitchen-design/* /kitchens-and-interiors 301

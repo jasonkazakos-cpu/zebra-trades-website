@@ -60,8 +60,8 @@ export default function AboutPage() {
                 {siteConfig.yearsAsZebra} years, built on the back of{" "}
                 {siteConfig.yearsTrading} years&apos; hands-on experience as a
                 tradesman. That experience covers everything from quick
-                handyman fixes to full kitchen installations, plumbing and
-                outdoor builds.
+                handyman fixes to full kitchen installations, fitted furniture
+                and outdoor builds.
               </p>
               <p>
                 The name comes from the way we work: black and white pricing,

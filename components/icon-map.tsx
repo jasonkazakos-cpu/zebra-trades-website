@@ -11,6 +11,9 @@ import {
   Flame,
   PanelRight,
   Fence,
+  DoorOpen,
+  BedDouble,
+  Laptop,
   type LucideProps,
 } from "lucide-react";
 
@@ -27,6 +30,9 @@ export const iconMap: Record<string, React.ComponentType<LucideProps>> = {
   Flame,
   PanelRight,
   Fence,
+  DoorOpen,
+  BedDouble,
+  Laptop,
 };
 
 export function ServiceIcon({

@@ -18,15 +18,16 @@ export type Location = {
 };
 
 export const serviceLinks: { label: string; href: string; description: string }[] = [
-  { label: "Handyman", href: "/handyman", description: "Odd jobs, door fitting, TV mounting, flat-pack assembly and general home repairs." },
   { label: "Kitchen Installation", href: "/kitchen-installation", description: "Full kitchen fitting from strip-out to final fix, including worktops, sinks and appliances." },
   { label: "Kitchen Design & Supply", href: "/kitchen-installation", description: "Kitchen design consultations and supply packages tailored to your budget and style." },
-  { label: "Media Walls", href: "/media-walls", description: "Bespoke media wall construction with electric fireplaces, TV recesses and LED lighting." },
-  { label: "Plumbing", href: "/plumbing", description: "Tap repairs, toilet installation, radiator work and general plumbing maintenance." },
+  { label: "Kitchen Door Replacement", href: "/kitchen-door-replacement", description: "New doors, drawer fronts, end panels and plinths on your existing units." },
+  { label: "Fitted Bedrooms", href: "/fitted-bedrooms", description: "Fitted wardrobes and bedroom furniture, planned around your room." },
+  { label: "Home Offices", href: "/home-offices", description: "Fitted desks, storage and shelving built to the space you have." },
+  { label: "Appliance Installation", href: "/appliance-installation", description: "Professional fitting of washing machines, dishwashers, ovens and more." },
   { label: "Pergolas & Gazebos", href: "/pergolas", description: "Timber and aluminium pergolas, gazebos and outdoor shade structures." },
   { label: "Garden Rooms", href: "/garden-rooms", description: "Fully insulated garden rooms for home offices, studios and leisure spaces." },
-  { label: "Air Conditioning", href: "/services", description: "Domestic air conditioning supply and installation from qualified engineers." },
-  { label: "Appliance Installation", href: "/appliance-installation", description: "Professional fitting of washing machines, dishwashers, ovens and more." },
+  { label: "Media Walls", href: "/media-walls", description: "Bespoke media wall construction with electric fireplaces, TV recesses and LED lighting." },
+  { label: "Handyman", href: "/handyman", description: "Odd jobs, door fitting, TV mounting, flat-pack assembly and small plumbing repairs." },
 ];
 
 export const locations: Location[] = [
@@ -64,12 +65,12 @@ export const locations: Location[] = [
     intro: "Zebra Trades is based in Cheshunt — it's where our team lives and works, and where we've built our reputation over more than seven years. From handyman jobs and kitchen installations to bespoke media walls and garden rooms, we carry out every job here to the same high standard we'd expect in our own homes. As a local business based on your doorstep, you'll find us straightforward, reliable and easy to reach.",
     nearbyTowns: ["Broxbourne", "Waltham Cross", "Goffs Oak", "Cuffley", "Hoddesdon"],
     seoTitle: "Handyman & Home Improvement Services in Cheshunt | Zebra Trades",
-    seoDescription: "Zebra Trades is based in Cheshunt, Hertfordshire. Handyman, kitchen installation, media walls, plumbing, garden rooms and more. Free quotes.",
+    seoDescription: "Zebra Trades is based in Cheshunt, Hertfordshire. Handyman, kitchen installation, media walls, fitted bedrooms, garden rooms and more. Free quotes.",
     faqs: [
       { question: "Are you based in Cheshunt?", answer: "Yes — Zebra Trades is based in Cheshunt and carries out work here every week. We're a genuinely local business, not a national company with a local listing." },
       { question: "How quickly can you start a job in Cheshunt?", answer: "For smaller handyman jobs we can often visit within the week. Larger projects such as kitchen installations and media walls are booked in advance — contact us to discuss your timeframe." },
       { question: "Do you offer free quotations in Cheshunt?", answer: "Yes. All quotations are free, written and agreed before any work begins. There's no obligation to proceed." },
-      { question: "What services do you offer in Cheshunt?", answer: "We cover handyman work, kitchen installation, media walls, plumbing, garden rooms, pergolas, air conditioning and appliance installation. Get in touch to discuss your project." },
+      { question: "What services do you offer in Cheshunt?", answer: "Our speciality is kitchens: design, installation and door replacement, plus fitted bedrooms and home offices. We also build pergolas, garden rooms and media walls, and take on handyman jobs and appliance installation. Get in touch to discuss your project." },
     ],
   },
   {
@@ -85,7 +86,7 @@ export const locations: Location[] = [
     intro: "Broxbourne is one of our most active areas, and it's easy to see why — the mix of family homes, period properties and newer developments keeps our team busy with everything from kitchen refits to bespoke media walls. Whether you need a reliable handyman for a list of odd jobs or a full garden room installation, Zebra Trades brings the same professional finish and transparent pricing to every home in Broxbourne.",
     nearbyTowns: ["Cheshunt", "Hoddesdon", "Waltham Cross", "Hertford", "Ware"],
     seoTitle: "Handyman & Home Improvement Services in Broxbourne | Zebra Trades",
-    seoDescription: "Professional handyman, kitchen installation, media walls, plumbing and garden rooms in Broxbourne, Hertfordshire. Free no-obligation quotes from Zebra Trades.",
+    seoDescription: "Professional handyman, kitchen installation, media walls, fitted bedrooms and garden rooms in Broxbourne, Hertfordshire. Free no-obligation quotes from Zebra Trades.",
     faqs: [
       { question: "Do you work in Broxbourne regularly?", answer: "Yes — Broxbourne is one of our core areas and we carry out work here throughout the year across all our services." },
       { question: "Can you fit a kitchen in Broxbourne?", answer: "Yes. We carry out full kitchen installations in Broxbourne, from strip-out and first fix through to final finish. We work with all major kitchen suppliers." },
@@ -106,11 +107,11 @@ export const locations: Location[] = [
     intro: "Waltham Cross sits right on the Hertfordshire and Enfield border, and Zebra Trades works here regularly across all our services. The area's varied housing stock — from Victorian terraces to modern new-builds — means we're experienced with a wide range of property types. Whether your home needs a straightforward repair, a new kitchen or a feature media wall, our team brings the same professionalism and care to every Waltham Cross property.",
     nearbyTowns: ["Cheshunt", "Enfield", "Broxbourne", "Goffs Oak", "Cuffley"],
     seoTitle: "Handyman & Home Improvement Services in Waltham Cross | Zebra Trades",
-    seoDescription: "Reliable handyman, kitchen installation, media walls and plumbing services in Waltham Cross, Hertfordshire. Free quotes from Zebra Trades.",
+    seoDescription: "Reliable handyman, kitchen installation, media walls and fitted bedrooms in Waltham Cross, Hertfordshire. Free quotes from Zebra Trades.",
     faqs: [
       { question: "Do you cover Waltham Cross?", answer: "Yes — Waltham Cross is within our core coverage area and we carry out work here regularly." },
       { question: "Can you install a media wall in Waltham Cross?", answer: "Yes. We design and build bespoke media walls across Waltham Cross, with options including electric fireplaces, TV recesses and integrated LED lighting." },
-      { question: "Do you carry out plumbing work in Waltham Cross?", answer: "Yes. We handle a range of plumbing work including tap replacement, toilet fitting, radiator repairs and general plumbing maintenance." },
+      { question: "Do you carry out plumbing work in Waltham Cross?", answer: "We take on small plumbing jobs in Waltham Cross as part of our handyman service, such as taps, toilets, leaks and radiator valves. Gas work and full bathrooms need a specialist." },
       { question: "How do I book a job in Waltham Cross?", answer: "Call us or send a message through our contact page. We'll arrange a convenient time to visit, assess the work and provide a free written quote." },
     ],
   },
@@ -127,7 +128,7 @@ export const locations: Location[] = [
     intro: "Hoddesdon is a town our team knows well, and we work here across all our services throughout the year. From flat-pack assembly and TV mounting for busy households to full kitchen installations and garden room builds, we bring the same attention to detail and clear pricing to every Hoddesdon job. If you've been putting off a list of home improvements, we're a straightforward local trade business ready to help.",
     nearbyTowns: ["Broxbourne", "Hertford", "Ware", "Cheshunt", "Harlow"],
     seoTitle: "Handyman & Home Improvement Services in Hoddesdon | Zebra Trades",
-    seoDescription: "Trusted handyman, kitchen installation, media walls, plumbing and garden rooms in Hoddesdon, Hertfordshire. Free no-obligation quotes from Zebra Trades.",
+    seoDescription: "Trusted handyman, kitchen installation, media walls, fitted bedrooms and garden rooms in Hoddesdon, Hertfordshire. Free no-obligation quotes from Zebra Trades.",
     faqs: [
       { question: "Do you work in Hoddesdon?", answer: "Yes — Hoddesdon is one of our regular working areas and we cover all our services here." },
       { question: "Can you help with a list of handyman jobs in Hoddesdon?", answer: "Yes. Our half-day and full-day handyman packages are designed exactly for this — we work through your list in order of priority." },
@@ -148,7 +149,7 @@ export const locations: Location[] = [
     intro: "As the county town of Hertfordshire, Hertford has a wide variety of property types — and Zebra Trades has experience working across all of them. From handyman repairs in riverside cottages to kitchen installations in larger family homes, we approach every Hertford job with the same rigour and care. Our team covers Hertford regularly and is familiar with the area, meaning no wasted time and no unexpected complications.",
     nearbyTowns: ["Ware", "Hoddesdon", "Broxbourne", "Stevenage", "Potters Bar"],
     seoTitle: "Handyman & Home Improvement Services in Hertford | Zebra Trades",
-    seoDescription: "Professional handyman, kitchen fitting, media walls, plumbing and garden rooms in Hertford. Free quotes from Zebra Trades, your local Hertfordshire trade team.",
+    seoDescription: "Professional handyman, kitchen fitting, media walls, fitted bedrooms and garden rooms in Hertford. Free quotes from Zebra Trades, your local Hertfordshire trade team.",
     faqs: [
       { question: "Do you cover Hertford?", answer: "Yes — we work in Hertford regularly and cover the full range of our services here." },
       { question: "Can you fit a kitchen in Hertford?", answer: "Yes. We carry out full kitchen installations in Hertford, working with all the main suppliers including Howdens, Wren and IKEA kitchens." },
@@ -168,11 +169,11 @@ export const locations: Location[] = [
     intro: "Ware is a town our team covers consistently throughout the year, carrying out everything from straightforward handyman repairs to complete kitchen and media wall installations. The town's mix of period and modern homes means we regularly adapt our approach — but our commitment to clean workmanship, clear pricing and punctuality stays the same on every job. If your home in Ware needs attention, Zebra Trades is ready to help.",
     nearbyTowns: ["Hertford", "Hoddesdon", "Broxbourne", "Stevenage", "Harlow"],
     seoTitle: "Handyman & Home Improvement Services in Ware, Hertfordshire | Zebra Trades",
-    seoDescription: "Reliable handyman, kitchen installation, media walls, plumbing and garden rooms in Ware, Hertfordshire. Free no-obligation quotes from Zebra Trades.",
+    seoDescription: "Reliable handyman, kitchen installation, media walls, fitted bedrooms and garden rooms in Ware, Hertfordshire. Free no-obligation quotes from Zebra Trades.",
     faqs: [
       { question: "Do you work in Ware?", answer: "Yes — Ware is part of our regular working area and we cover all our services here throughout the year." },
       { question: "Can you fit a media wall in Ware?", answer: "Yes. We design and build bespoke media walls in Ware, including electric fireplace installation, TV recesses and LED lighting packages." },
-      { question: "Do you carry out plumbing work in Ware?", answer: "Yes. We carry out general plumbing repairs and installations in Ware, including taps, toilets, radiators and more." },
+      { question: "Do you carry out plumbing work in Ware?", answer: "We take on small plumbing jobs in Ware as part of our handyman service, such as taps, toilets, leaks and radiator valves. Gas work and full bathrooms need a specialist." },
       { question: "Is there a call-out charge for Ware?", answer: "No — we provide free quotations with no call-out charge. The price you're quoted is the price you pay." },
     ],
   },
@@ -188,10 +189,10 @@ export const locations: Location[] = [
     intro: "Potters Bar is well within our regular coverage area, and the town's strong mix of detached and semi-detached family homes keeps our team busy with a wide variety of projects. From a single handyman visit to resolve a list of small repairs, to a full bespoke media wall or garden room installation, Zebra Trades provides the same professional, reliable service in Potters Bar as we do throughout Hertfordshire.",
     nearbyTowns: ["Cuffley", "Enfield", "Hertford", "Cheshunt", "Barnet"],
     seoTitle: "Handyman & Home Improvement Services in Potters Bar | Zebra Trades",
-    seoDescription: "Trusted handyman, kitchen installation, media walls, plumbing and garden rooms in Potters Bar, Hertfordshire. Free quotes from Zebra Trades.",
+    seoDescription: "Trusted handyman, kitchen installation, media walls, fitted bedrooms and garden rooms in Potters Bar, Hertfordshire. Free quotes from Zebra Trades.",
     faqs: [
       { question: "Do you cover Potters Bar?", answer: "Yes — Potters Bar is within our regular working area and we carry out all our services here." },
-      { question: "Can you install air conditioning in Potters Bar?", answer: "Yes. We supply and install domestic air conditioning systems in Potters Bar, carried out by qualified engineers." },
+      { question: "Can you fit wardrobes or a home office in Potters Bar?", answer: "Yes. We plan and fit fitted bedrooms and home offices in Potters Bar, built to the room, with a free survey and a fixed, written quote." },
       { question: "Do you build garden rooms in Potters Bar?", answer: "Yes. We design and install fully insulated garden rooms in Potters Bar, suitable for home offices, studios and leisure use." },
       { question: "How do I get started?", answer: "Contact us by phone or through our contact form. We'll arrange a convenient time to visit, discuss your project and provide a free written quote." },
     ],
@@ -251,7 +252,7 @@ export const locations: Location[] = [
     intro: "Enfield sits just across the Hertfordshire border and has been a natural extension of our working area for many years. The borough's large housing stock, from Edwardian semis to modern new-builds, means we're regularly called upon for everything from kitchen installations and plumbing repairs to feature media walls and appliance fitting. If you're in Enfield and need a professional, reliable tradesperson, Zebra Trades is a trusted name that works locally every week.",
     nearbyTowns: ["Waltham Cross", "Cheshunt", "Potters Bar", "Cuffley", "Barnet"],
     seoTitle: "Handyman & Home Improvement Services in Enfield | Zebra Trades",
-    seoDescription: "Professional handyman, kitchen installation, media walls, plumbing and appliance fitting in Enfield. Free no-obligation quotes from Zebra Trades.",
+    seoDescription: "Professional handyman, kitchen installation, media walls, fitted bedrooms and appliance fitting in Enfield. Free no-obligation quotes from Zebra Trades.",
     faqs: [
       { question: "Do you cover Enfield?", answer: "Yes — Enfield is within our regular working area. We cover both the EN1–EN3 postcodes and parts of EN4 and EN8." },
       { question: "Can you fit a kitchen in Enfield?", answer: "Yes. We carry out full kitchen installations in Enfield, from strip-out through to final finish, working with all the main kitchen suppliers." },
@@ -271,7 +272,7 @@ export const locations: Location[] = [
     intro: "Harlow is the furthest eastern point of our regular coverage area, and a town we visit consistently for handyman work, kitchen installations and media wall projects. The town's large volume of family homes, many of which were built in the post-war period and have since been extended and improved, makes it a natural fit for the kind of quality home improvement work Zebra Trades specialises in. Clear pricing and professional workmanship — the same wherever we work.",
     nearbyTowns: ["Epping", "Hoddesdon", "Ware", "Broxbourne", "Hertford"],
     seoTitle: "Handyman & Home Improvement Services in Harlow, Essex | Zebra Trades",
-    seoDescription: "Reliable handyman, kitchen installation, media walls, plumbing and garden rooms in Harlow, Essex. Free no-obligation quotes from Zebra Trades.",
+    seoDescription: "Reliable handyman, kitchen installation, media walls, fitted bedrooms and garden rooms in Harlow, Essex. Free no-obligation quotes from Zebra Trades.",
     faqs: [
       { question: "Do you cover Harlow?", answer: "Yes — Harlow is within our working area and we carry out a range of services here including handyman work, kitchen installation and media walls." },
       { question: "Is there a travel charge for Harlow?", answer: "No additional travel charge applies to Harlow. Our quotes are fixed prices for the work described, with no hidden extras." },
@@ -291,7 +292,7 @@ export const locations: Location[] = [
     intro: "Epping and the surrounding forest villages are areas we know well, with a mix of rural properties, village homes and newer developments all benefiting from our services. Whether it's a bespoke media wall for a converted property, a garden room on a generous plot, or a straightforward handyman visit to work through a list of repairs, Zebra Trades approaches every Epping job with the same level of professionalism and care.",
     nearbyTowns: ["Harlow", "Cheshunt", "Waltham Cross", "Hoddesdon", "Broxbourne"],
     seoTitle: "Handyman & Home Improvement Services in Epping, Essex | Zebra Trades",
-    seoDescription: "Trusted handyman, kitchen installation, media walls, plumbing and garden rooms in Epping, Essex. Free no-obligation quotes from Zebra Trades.",
+    seoDescription: "Trusted handyman, kitchen installation, media walls, fitted bedrooms and garden rooms in Epping, Essex. Free no-obligation quotes from Zebra Trades.",
     faqs: [
       { question: "Do you work in Epping?", answer: "Yes — Epping is within our regular coverage area and we carry out work here across all our services." },
       { question: "Do you build garden rooms in Epping?", answer: "Yes. Garden rooms are popular in Epping given the larger plots available, and we carry out full installations including groundwork, insulation and electrics." },
@@ -311,7 +312,7 @@ export const locations: Location[] = [
     intro: "Stevenage is our northernmost regular coverage area and one we visit for a broad range of work. As one of the UK's original new towns, Stevenage has a large volume of housing that is now at the age where kitchens, bathrooms and interiors are being updated and improved — and that's exactly the kind of project our team handles every day. Whether you're in the old town or the newer residential areas, Zebra Trades provides professional, punctual home improvement services with fixed, transparent pricing.",
     nearbyTowns: ["Hertford", "Ware", "Hoddesdon", "Potters Bar", "Harlow"],
     seoTitle: "Handyman & Home Improvement Services in Stevenage | Zebra Trades",
-    seoDescription: "Professional handyman, kitchen installation, media walls, plumbing and appliance fitting in Stevenage, Hertfordshire. Free quotes from Zebra Trades.",
+    seoDescription: "Professional handyman, kitchen installation, media walls, fitted bedrooms and appliance fitting in Stevenage, Hertfordshire. Free quotes from Zebra Trades.",
     faqs: [
       { question: "Do you cover Stevenage?", answer: "Yes — Stevenage is the northern edge of our regular working area and we carry out work here across all our main services." },
       { question: "Can you fit a kitchen in Stevenage?", answer: "Yes. We carry out full kitchen installations in Stevenage, from strip-out and plumbing through to final finish and appliance connection." },
@@ -332,7 +333,7 @@ export const locations: Location[] = [
     intro: "Waltham Abbey sits on the edge of Epping Forest and is well within our regular working area, with easy access from our Cheshunt base. The town has a wonderful mix of period properties and modern homes, and our team regularly works here across all our services. Whether you need a reliable handyman, a bespoke media wall or a garden room to make the most of your outdoor space, Zebra Trades brings professional workmanship and clear, fixed pricing to every job in Waltham Abbey.",
     nearbyTowns: ["Cheshunt", "Epping", "Waltham Cross", "Enfield", "Broxbourne"],
     seoTitle: "Handyman & Home Improvement Services in Waltham Abbey | Zebra Trades",
-    seoDescription: "Reliable handyman, kitchen installation, media walls, plumbing and garden rooms in Waltham Abbey, Essex. Free no-obligation quotes from Zebra Trades.",
+    seoDescription: "Reliable handyman, kitchen installation, media walls, fitted bedrooms and garden rooms in Waltham Abbey, Essex. Free no-obligation quotes from Zebra Trades.",
     faqs: [
       { question: "Do you work in Waltham Abbey?", answer: "Yes — Waltham Abbey is within our regular working area and we carry out work here across all our services throughout the year." },
       { question: "Can you build a garden room in Waltham Abbey?", answer: "Yes. Garden rooms are popular in Waltham Abbey given the larger plots available, and we carry out full installations including groundwork, insulation and electrics." },
@@ -352,7 +353,7 @@ export const locations: Location[] = [
     intro: "Welwyn Garden City is one of the UK's original garden cities, and the quality of its housing stock reflects that heritage. Our team works here regularly across the full range of our services, from handyman repairs in the town's Arts and Crafts homes to bespoke media walls and kitchen installations in larger modern properties. If you're a homeowner in Welwyn Garden City looking for a local, reliable tradesperson who will treat your home with care, Zebra Trades is ready to help.",
     nearbyTowns: ["Hatfield", "Hertford", "Stevenage", "Potters Bar", "Cuffley"],
     seoTitle: "Handyman & Home Improvement Services in Welwyn Garden City | Zebra Trades",
-    seoDescription: "Professional handyman, kitchen installation, media walls, plumbing and garden rooms in Welwyn Garden City, Hertfordshire. Free quotes from Zebra Trades.",
+    seoDescription: "Professional handyman, kitchen installation, media walls, fitted bedrooms and garden rooms in Welwyn Garden City, Hertfordshire. Free quotes from Zebra Trades.",
     faqs: [
       { question: "Do you cover Welwyn Garden City?", answer: "Yes — Welwyn Garden City is within our working area and we visit here regularly for a range of home improvement services." },
       { question: "Can you fit a kitchen in Welwyn Garden City?", answer: "Yes. We carry out full kitchen installations in Welwyn Garden City, from strip-out and plumbing through to final finish and appliance connection." },
@@ -372,7 +373,7 @@ export const locations: Location[] = [
     intro: "St Albans is one of Hertfordshire's most sought-after towns, with a wide variety of property types from Georgian townhouses in the city centre to spacious detached homes in the surrounding villages. Zebra Trades works across St Albans and the surrounding AL postcodes, bringing the same high standards and transparent pricing we're known for across all our other areas. Whether you're planning a full kitchen refurbishment, a bespoke media wall or a handyman visit to work through a list of repairs, we're a reliable local choice.",
     nearbyTowns: ["Hatfield", "Potters Bar", "Welwyn Garden City", "Harpenden", "London Colney"],
     seoTitle: "Handyman & Home Improvement Services in St Albans | Zebra Trades",
-    seoDescription: "Trusted handyman, kitchen installation, media walls, plumbing and garden rooms in St Albans, Hertfordshire. Free no-obligation quotes from Zebra Trades.",
+    seoDescription: "Trusted handyman, kitchen installation, media walls, fitted bedrooms and garden rooms in St Albans, Hertfordshire. Free no-obligation quotes from Zebra Trades.",
     faqs: [
       { question: "Do you cover St Albans?", answer: "Yes — St Albans is within our working area and we cover all our services across the AL1, AL2 and AL3 postcode districts." },
       { question: "Can you install a media wall in St Albans?", answer: "Yes. We design and build bespoke media walls in St Albans, with options including electric fireplaces, TV recesses and integrated LED lighting packages." },
@@ -392,7 +393,7 @@ export const locations: Location[] = [
     intro: "Hatfield is a town that combines a historic old town with a large modern new town development, giving a diverse mix of property types that our team is experienced working across. From compact starter homes in the new town to larger properties around the old town and beyond, Zebra Trades brings the same reliable service and honest pricing to every job in Hatfield. We work here regularly for handyman visits, kitchen installations, media walls and more.",
     nearbyTowns: ["Welwyn Garden City", "St Albans", "Potters Bar", "Hertford", "Stevenage"],
     seoTitle: "Handyman & Home Improvement Services in Hatfield | Zebra Trades",
-    seoDescription: "Reliable handyman, kitchen installation, media walls, plumbing and garden rooms in Hatfield, Hertfordshire. Free no-obligation quotes from Zebra Trades.",
+    seoDescription: "Reliable handyman, kitchen installation, media walls, fitted bedrooms and garden rooms in Hatfield, Hertfordshire. Free no-obligation quotes from Zebra Trades.",
     faqs: [
       { question: "Do you work in Hatfield?", answer: "Yes — Hatfield is within our regular working area and we carry out all our services here throughout the year." },
       { question: "Can you build a garden room in Hatfield?", answer: "Yes. We carry out full garden room installations in Hatfield, including groundwork, insulation, electrics and interior fitting." },
@@ -412,7 +413,7 @@ export const locations: Location[] = [
     intro: "Bishops Stortford is an affluent market town on the Hertfordshire and Essex border, with an excellent stock of larger family homes that are well suited to the kind of high-quality home improvements Zebra Trades specialises in. We work in Bishops Stortford and the surrounding CM23 postcode for kitchen installations, bespoke media walls, garden rooms and more. If you're looking for a professional, reliable tradesperson who takes pride in the quality of their work, you'll find us a good fit.",
     nearbyTowns: ["Harlow", "Hertford", "Ware", "Stevenage", "Saffron Walden"],
     seoTitle: "Handyman & Home Improvement Services in Bishops Stortford | Zebra Trades",
-    seoDescription: "Professional handyman, kitchen installation, media walls, plumbing and garden rooms in Bishops Stortford, Hertfordshire. Free quotes from Zebra Trades.",
+    seoDescription: "Professional handyman, kitchen installation, media walls, fitted bedrooms and garden rooms in Bishops Stortford, Hertfordshire. Free quotes from Zebra Trades.",
     faqs: [
       { question: "Do you cover Bishops Stortford?", answer: "Yes — Bishops Stortford is within our working area and we travel here regularly for a range of home improvement projects." },
       { question: "Can you install a kitchen in Bishops Stortford?", answer: "Yes. We carry out full kitchen installations in Bishops Stortford, from initial strip-out through to final finish and appliance connection." },
@@ -429,14 +430,14 @@ export const locations: Location[] = [
     longitude: -0.2003,
     postcodeDistricts: ["EN4", "EN5"],
     heroText: "Home Improvement Services in Barnet",
-    intro: "Barnet sits on the southern edge of Hertfordshire, close to the M25 and within easy reach of our Cheshunt base. It's an area we visit regularly for kitchen installations, media wall builds, plumbing and handyman work, serving the wide variety of homes across the EN4 and EN5 postcodes. The mix of Victorian terraces, Edwardian semis and detached family homes in Barnet keeps our team busy throughout the year, and we approach every property with the same care and professionalism.",
+    intro: "Barnet sits on the southern edge of Hertfordshire, close to the M25 and within easy reach of our Cheshunt base. It's an area we visit regularly for kitchen installations, media wall builds, fitted furniture and handyman work, serving the wide variety of homes across the EN4 and EN5 postcodes. The mix of Victorian terraces, Edwardian semis and detached family homes in Barnet keeps our team busy throughout the year, and we approach every property with the same care and professionalism.",
     nearbyTowns: ["Potters Bar", "Enfield", "Waltham Cross", "Cheshunt", "Finchley"],
     seoTitle: "Handyman & Home Improvement Services in Barnet | Zebra Trades",
-    seoDescription: "Trusted handyman, kitchen installation, media walls, plumbing and garden rooms in Barnet, Hertfordshire. Free no-obligation quotes from Zebra Trades.",
+    seoDescription: "Trusted handyman, kitchen installation, media walls, fitted bedrooms and garden rooms in Barnet, Hertfordshire. Free no-obligation quotes from Zebra Trades.",
     faqs: [
       { question: "Do you work in Barnet?", answer: "Yes — Barnet is within our regular coverage area and we carry out work across EN4 and EN5 throughout the year." },
       { question: "Can you install a media wall in Barnet?", answer: "Yes. We design and build bespoke media walls in Barnet, including electric fireplace installation, TV recesses and integrated LED lighting." },
-      { question: "Do you carry out plumbing work in Barnet?", answer: "Yes. Our plumbing services in Barnet include tap replacement, toilet installation, radiator work and general plumbing maintenance." },
+      { question: "Do you carry out plumbing work in Barnet?", answer: "We take on small plumbing jobs in Barnet as part of our handyman service, such as taps, toilets, leaks and radiator valves. Gas work and full bathrooms need a specialist." },
       { question: "How do I get started with a project in Barnet?", answer: "Contact us by phone or through our contact form to arrange a free survey and written quotation. There's no obligation to proceed." },
     ],
   },

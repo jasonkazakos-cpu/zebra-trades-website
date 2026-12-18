@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     template: "%s | Zebra Trades",
   },
   description:
-    "Zebra Trades provides handyman, kitchen, plumbing and home improvement services across Cheshunt and Hertfordshire, with fixed, written pricing on every job.",
+    "Zebra Trades fits kitchens, kitchen doors, fitted bedrooms and home offices, plus pergolas, garden rooms, media walls and handyman work across Cheshunt and Hertfordshire, with fixed, written pricing on every job.",
   keywords: [
     "handyman Cheshunt",
     "home improvements Hertfordshire",

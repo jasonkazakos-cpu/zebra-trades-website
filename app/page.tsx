@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Container from "@/components/Container";
 import Button from "@/components/Button";
 import Docket from "@/components/Docket";
 import StatStrip from "@/components/StatStrip";
-import ServiceCard from "@/components/ServiceCard";
 import ValueProps from "@/components/ValueProps";
 import ProcessSteps from "@/components/ProcessSteps";
 import SectionHeading from "@/components/SectionHeading";
@@ -12,7 +12,7 @@ import Testimonials, { GoogleRatingBadge } from "@/components/Testimonials";
 import CtaBand from "@/components/CtaBand";
 import Gallery from "@/components/Gallery";
 import { recentWork } from "@/data/recent-work";
-import { services } from "@/data/services";
+import { services, serviceGroups } from "@/data/services";
 import { siteConfig } from "@/data/site";
 import { ArrowRight, Wrench, Award } from "lucide-react";
 import FacebookIcon from "@/components/icons/FacebookIcon";
@@ -20,7 +20,7 @@ import FacebookIcon from "@/components/icons/FacebookIcon";
 export const metadata: Metadata = {
   title: "Home Improvements in Cheshunt & Hertfordshire",
   description:
-    "Zebra Trades provides handyman, kitchen, plumbing and home improvement services across Cheshunt and Hertfordshire, with fixed, written pricing on every job.",
+    "Zebra Trades fits kitchens, kitchen doors, fitted bedrooms and home offices, plus pergolas, garden rooms, media walls and handyman work across Cheshunt and Hertfordshire, with fixed, written pricing on every job.",
 };
 
 export default function Home() {
@@ -57,7 +57,8 @@ export default function Home() {
             </h1>
             <p className="mt-6 max-w-md text-base leading-relaxed text-paper/75 sm:text-lg">
               Honest home improvements from a tradesman with {siteConfig.yearsTrading}{" "}
-              years on the tools — handyman jobs, kitchens, plumbing and more,
+              years on the tools — kitchens, fitted bedrooms and home offices, plus
+              home improvements and handyman jobs,
               every quote agreed in writing before we start.
             </p>
 
@@ -96,13 +97,54 @@ export default function Home() {
         <Container className="py-16 sm:py-20">
           <SectionHeading
             eyebrow="What We Do"
-            title="Our Services"
-            subtitle="From a one-off repair to a full kitchen fit-out, here's how we can help around your home."
+            title="How We Can Help"
+            subtitle="Kitchens and fitted interiors are our speciality, backed by quality home improvements around the rest of the house."
           />
-          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {services.map((service) => (
-              <ServiceCard key={service.slug} service={service} />
-            ))}
+          <div className="mt-10 grid gap-6 lg:grid-cols-2">
+            {serviceGroups.map((group) => {
+              const groupServices = services.filter((s) => s.group === group.key);
+              return (
+                <div
+                  key={group.key}
+                  className={`flex flex-col rounded-sm border p-7 sm:p-8 ${
+                    group.key === "interiors" ? "border-ink bg-ink text-paper" : "border-line bg-chalk text-ink"
+                  }`}
+                >
+                  <p className="font-mono text-xs uppercase tracking-[0.2em] text-accent">{group.eyebrow}</p>
+                  <h3 className="mt-2 font-display text-2xl font-bold uppercase tracking-tight sm:text-3xl">
+                    {group.title}
+                  </h3>
+                  <p className={`mt-3 text-sm leading-relaxed ${group.key === "interiors" ? "text-paper/75" : "text-slate"}`}>
+                    {group.subtitle}
+                  </p>
+                  <ul className="mt-6 grid gap-2 sm:grid-cols-2">
+                    {groupServices.map((service) => (
+                      <li key={service.slug}>
+                        <Link
+                          href={service.href ?? `/contact?service=${encodeURIComponent(service.title)}`}
+                          className={`group flex items-center justify-between gap-2 rounded-sm border px-4 py-3 text-sm font-semibold transition-colors ${
+                            group.key === "interiors"
+                              ? "border-paper/15 hover:border-accent"
+                              : "border-line bg-paper hover:border-accent"
+                          }`}
+                        >
+                          <span className="flex items-center gap-2">
+                            <span className="size-2 shrink-0 rounded-full" style={{ backgroundColor: service.swatch }} aria-hidden="true" />
+                            {service.title}
+                          </span>
+                          <ArrowRight className="size-4 shrink-0 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                  <div className="mt-auto pt-7">
+                    <Button href={group.href} variant={group.key === "interiors" ? "primary" : "ghost-dark"} icon={<ArrowRight className="size-4" aria-hidden="true" />}>
+                      {group.key === "interiors" ? "Explore Kitchens & Interiors" : "See Home Improvements"}
+                    </Button>
+                  </div>
+                </div>
+              );
+            })}
           </div>
           <div className="mt-10 flex justify-center">
             <Button href="/services" variant="ghost-dark">
@@ -175,8 +217,8 @@ export default function Home() {
                   honest pricing and excellent customer service.
                 </p>
                 <p>
-                  Whether you need a handyman, kitchen installation, pergola,
-                  plumbing work or a media wall installation, every project
+                  Whether you need a new kitchen, fitted wardrobes, a pergola, a
+                  media wall or a few handyman jobs, every project
                   receives the same attention to detail and commitment to
                   quality.
                 </p>

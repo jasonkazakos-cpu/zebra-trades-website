@@ -18,13 +18,14 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = {
   title: "Handyman Services & Pricing in Cheshunt & Hertfordshire",
   description:
-    "Trusted handyman services in Cheshunt and Hertfordshire — door fitting, TV wall mounting, flat-pack assembly and more. Fixed-price visits from £75, free quotes, fully insured.",
+    "Trusted handyman services in Cheshunt and Hertfordshire — door fitting, TV wall mounting, flat-pack assembly, small plumbing jobs and more. Fixed-price visits from £75, free quotes, fully insured.",
   keywords: [
     "Handyman Cheshunt",
     "Handyman Hertfordshire",
     "TV Wall Mounting Cheshunt",
     "Flat Pack Assembly Cheshunt",
     "Door Fitting Cheshunt",
+    "Tap Repair Cheshunt",
   ],
 };
 
@@ -132,6 +133,31 @@ const categories: PricingCategory[] = [
     note: "Large fencing projects benefit from reduced labour rates. Contact us for a free quotation.",
   },
   {
+    title: "Small Plumbing Jobs",
+    icon: "Droplets",
+    items: [
+      { name: "Tap Washer Replacement", price: "From £75" },
+      { name: "Tap Re-Seating", price: "From £75" },
+      { name: "Mixer Tap Replacement", price: "From £95" },
+      { name: "Kitchen Tap Installation (Customer Supplied)", price: "From £95" },
+      { name: "Bathroom Tap Installation (Customer Supplied)", price: "From £95" },
+      { name: "Boiling Water Tap Installation", price: "From £225" },
+      { name: "Kitchen Sink Installation", price: "From £175" },
+      { name: "Waste Trap Replacement", price: "From £75" },
+      { name: "Outside Tap Installation", price: "From £140" },
+      { name: "Toilet Seat Replacement", price: "From £75" },
+      { name: "Flush Valve or Fill Valve Replacement", price: "From £95" },
+      { name: "Cistern Repair", price: "From £95" },
+      { name: "Isolation Valve Replacement", price: "From £85" },
+      { name: "Shower Head or Hose Replacement", price: "From £75" },
+      { name: "Radiator Bleeding", price: "From £75" },
+      { name: "Radiator Valve or TRV Replacement", price: "From £95" },
+      { name: "Minor Leak Repair", price: "From £75" },
+      { name: "Pipe Lagging / Insulation", price: "From £75" },
+    ],
+    note: "We take on small plumbing repairs and replacements. Gas work, boilers and full bathroom installations need a specialist, and we're happy to point you in the right direction.",
+  },
+  {
     title: "Home Maintenance",
     icon: "Wrench",
     items: [
@@ -168,7 +194,8 @@ export default function HandymanPage() {
               Handyman Services In {siteConfig.baseTown} &amp; {siteConfig.county}
             </h1>
             <p className="mt-6 max-w-md text-base leading-relaxed text-paper/75 sm:text-lg">
-              Door fitting, TV wall mounting, flat-pack assembly and more —
+              Door fitting, TV wall mounting, flat-pack assembly, small plumbing
+              jobs and more —
               from a single odd job to a full day working through your list,
               every visit priced clearly upfront.
             </p>

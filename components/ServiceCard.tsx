@@ -11,7 +11,7 @@ export default function ServiceCard({
   variant?: "compact" | "full";
 }) {
   const href = service.href ?? `/contact?service=${encodeURIComponent(service.title)}`;
-  const ctaLabel = service.href ? "View pricing" : "Ask about this service";
+  const ctaLabel = service.href ? (service.ctaLabel ?? "View pricing") : "Ask about this service";
 
   return (
     <article

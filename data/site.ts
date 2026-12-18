@@ -39,12 +39,12 @@ export const siteConfig = {
   ],
 };
 
-export const navLinks = [
-  { href: "/", label: "Home" },
-  { href: "/about", label: "About Us" },
+export const navLinks: { href: string; label: string; short?: string; hideOnDesktop?: boolean }[] = [
+  { href: "/", label: "Home", hideOnDesktop: true },
+  { href: "/kitchens-and-interiors", label: "Kitchens & Interiors" },
   { href: "/services", label: "Services" },
-  { href: "/guides", label: "Advice & Guides" },
-  { href: "/areas", label: "Areas We Cover" },
+  { href: "/about", label: "About Us", short: "About" },
+  { href: "/guides", label: "Advice & Guides", short: "Guides" },
+  { href: "/areas", label: "Areas We Cover", short: "Areas" },
   { href: "/contact", label: "Contact" },
 ];
-

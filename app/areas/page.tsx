@@ -10,7 +10,7 @@ import { MapPin } from "lucide-react";
 export const metadata: Metadata = {
   title: "Areas We Cover | Zebra Trades Hertfordshire",
   description:
-    "Zebra Trades provides handyman, kitchen installation, media walls, plumbing, garden rooms and more across Hertfordshire and surrounding areas. Find your local area.",
+    "Zebra Trades provides kitchens, fitted bedrooms, home offices, media walls, garden rooms, handyman work and more across Hertfordshire and surrounding areas. Find your local area.",
 };
 
 export default function AreasPage() {
