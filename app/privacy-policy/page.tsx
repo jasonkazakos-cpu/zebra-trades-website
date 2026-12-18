@@ -19,7 +19,7 @@ export default function PrivacyPolicyPage() {
             tone="light"
             eyebrow="Legal"
             title="Privacy Policy"
-            subtitle="Last Updated: June 2026"
+            subtitle="Last Updated: December 2026"
           />
         </Container>
       </section>
@@ -126,6 +126,43 @@ export default function PrivacyPolicyPage() {
               <p className="mt-3">
                 Visitors may disable cookies through their browser settings
                 if preferred.
+              </p>
+            </div>
+
+            <div>
+              <h2 className="font-display text-xl font-bold uppercase tracking-tight text-ink sm:text-2xl">
+                Advertising Cookies (Google Ads)
+              </h2>
+              <p className="mt-3">
+                We advertise with Google Ads. To see which of our adverts lead
+                to enquiries, our website can use Google&apos;s conversion
+                tracking. When you first visit, we ask whether you accept these
+                cookies. If you accept, Google may set cookies that record
+                when someone who clicked one of our adverts goes on to contact
+                us, for example by sending our contact form, tapping our phone
+                number or tapping our WhatsApp button. If you reject them, no
+                advertising cookies are set and we don&apos;t use them for
+                tracking.
+              </p>
+              <p className="mt-3">
+                We use this information only to measure how well our
+                advertising works. It does not tell us who you are, and we do
+                not use it to build a profile of you. Google processes this
+                data under its own privacy policy, which you can read at{" "}
+                <a
+                  href="https://policies.google.com/privacy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-accent-dark underline"
+                >
+                  policies.google.com/privacy
+                </a>
+                .
+              </p>
+              <p className="mt-3">
+                You can change your mind at any time by clearing the cookies
+                and site data for our website in your browser settings. The
+                cookie choice will then appear again on your next visit.
               </p>
             </div>
 
